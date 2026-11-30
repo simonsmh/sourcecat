@@ -106,7 +106,7 @@ export const publicEeAuditRecordSchema = z.object({
     targetId: z.string(),
     targetType: z.string(),
     sourcecatVersion: z.string(),
-    metadata: z.record(z.unknown()).nullable(),
+    metadata: z.record(z.string(), z.unknown()).nullable(),
     orgId: z.number(),
 }).openapi('PublicEeAuditRecord');
 

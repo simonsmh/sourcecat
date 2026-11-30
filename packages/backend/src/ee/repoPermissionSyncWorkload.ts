@@ -287,7 +287,7 @@ const getBitbucketCloudPermissionSyncResult = async ({
     const parsedMetadata = repoMetadataSchema.safeParse(repo.metadata);
     if (!parsedMetadata.success) {
         throw new Error(
-            `Repo ${repo.id} has invalid metadata: ${JSON.stringify(parsedMetadata.error.errors)}`,
+            `Repo ${repo.id} has invalid metadata: ${JSON.stringify(parsedMetadata.error.issues)}`,
         );
     }
     const bitbucketCloudMetadata =
@@ -340,7 +340,7 @@ const getBitbucketServerPermissionSyncResult = async ({
     const parsedMetadata = repoMetadataSchema.safeParse(repo.metadata);
     if (!parsedMetadata.success) {
         throw new Error(
-            `Repo ${repo.id} has invalid metadata: ${JSON.stringify(parsedMetadata.error.errors)}`,
+            `Repo ${repo.id} has invalid metadata: ${JSON.stringify(parsedMetadata.error.issues)}`,
         );
     }
     const bitbucketServerMetadata =

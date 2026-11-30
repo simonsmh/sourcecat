@@ -68,7 +68,7 @@ export const loadJsonFile = async <T>(
         return schema.parse(parsedData);
     } catch (error) {
         if (error instanceof z.ZodError) {
-            throw new Error(`File '${filePath}' is invalid: ${error.errors.map(e => `${e.path.join('.')}: ${e.message}`).join(', ')}`);
+            throw new Error(`File '${filePath}' is invalid: ${error.issues.map(e => `${e.path.join('.')}: ${e.message}`).join(', ')}`);
         }
         throw error;
     }

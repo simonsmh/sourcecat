@@ -103,7 +103,7 @@
     "@replit/codemirror-lang-svelte": "^6.0.0",
     "@replit/codemirror-vim": "^6.2.1",
     "@sentry/nextjs": "^11.12.0",
-    "@sentry/profiling-node": "^10.71.0",
+    "@sentry/profiling-node": "^11.21.0",
     "@shopify/lang-jsonc": "^1.0.0",
     "@sourcecat/codemirror-lang-tcl": "workspace:*",
     "@sourcecat/db": "workspace:*",
@@ -207,7 +207,7 @@
     "uuid": "^14.0.0",
     "vscode-icons-js": "^11.6.1",
     "yaml": "^2.8.3",
-    "zod": "^4.6.6",
+    "zod": "^4.6.7",
     "zod-to-json-schema": "^3.24.5"
   },
   "devDependencies": {
